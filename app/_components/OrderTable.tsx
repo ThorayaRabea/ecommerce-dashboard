@@ -19,11 +19,9 @@ import { useRouter } from "next/navigation";
 import { useSelector, useDispatch } from "react-redux";
 import type { RootState, AppDispatch } from "../lib/store";
 import { fetchProductsBySearch, fetchSortedProducts, setSortParams } from "../lib/productsSlice";
-import type { Product } from "@/interfaces/home";
+import type { Product, DeliveryStatus, PaymentStatus } from "@/interfaces/home";
 
 const deliveryStatuses = ["Delivered", "Pending", "Shipped", "Cancelled"] as const;
-type DeliveryStatus = typeof deliveryStatuses[number];
-type PaymentStatus = "Paid" | "Unpaid";
 
 const paymentColor: Record<PaymentStatus, string> = {
   Paid: "#21C45D",

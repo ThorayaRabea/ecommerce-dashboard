@@ -28,12 +28,7 @@ import {
   ControlAuthorityIcon,
 } from "./icons";
 import { useSidebar } from "./DashboardLayout";
-
-interface MenuItem {
-  label: string;
-  path: string;
-  icon: React.ComponentType<{ size?: number }>;
-}
+import type { MenuItem } from "@/interfaces/home";
 
 const menuItems: MenuItem[] = [
   { label: "Dashboard", path: "/", icon: Home },

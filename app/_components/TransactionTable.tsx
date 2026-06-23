@@ -15,20 +15,9 @@ import {
 import { useRouter } from "next/navigation";
 import { useSelector } from "react-redux";
 import type { RootState } from "../lib/store";
-import type { Product, User } from "@/interfaces/home";
+import type { Product, User, TransStatus, Transaction } from "@/interfaces/home";
 import { Search, ChevronLeft, ChevronRight } from "lucide-react";
 import { FilterIcon, SortIcon, HorizontalDotsIcon } from "./icons";
-
-type TransStatus = "Completed" | "Pending" | "Cancelled";
-
-export interface Transaction {
-  id: string;
-  customer: string;
-  date: string;
-  total: number;
-  method: string;
-  status: TransStatus;
-}
 
 const methods = ["Visa", "PayPal", "Mastercard", "Skrill", "Payoneer"];
 const statusColor: Record<TransStatus, string> = {

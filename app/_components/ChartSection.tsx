@@ -10,18 +10,7 @@ import {
   ResponsiveContainer,
 } from "recharts";
 import { ThreeDotsIcon } from "./icons";
-
-interface ChartStats {
-  totalProducts: number;
-  stockProducts: number;
-  outOfStock: number;
-  revenue: number;
-}
-
-interface ChartDataPoint {
-  day: string;
-  value: number;
-}
+import type { ChartStats, ChartDataPoint } from "@/interfaces/home";
 
 const DAYS = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
 

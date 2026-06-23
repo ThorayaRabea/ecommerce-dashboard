@@ -1,13 +1,7 @@
 "use client";
 import { Box, Typography } from "@mui/material";
 import Link from "next/link";
-
-interface CategoryCardData {
-  icon: string;
-  label: string;
-  count: string;
-  slug: string;
-}
+import type { CategoryCardData } from "@/interfaces/home";
 
 export default function CategoryCard({ data }: { data: CategoryCardData }) {
   return (

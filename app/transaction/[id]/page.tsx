@@ -10,7 +10,7 @@ import type { RootState, AppDispatch } from "../../lib/store";
 import { fetchProducts } from "../../lib/productsSlice";
 import { fetchUsers } from "../../lib/userSlice";
 import { deriveTransactions } from "../../_components/TransactionTable";
-import type { Transaction } from "../../_components/TransactionTable";
+import type { Transaction } from "@/interfaces/home";
 import { ArrowBack, CheckCircle, Cancel, Schedule } from "@mui/icons-material";
 
 const statusIcon: Record<Transaction["status"], React.ReactNode> = {

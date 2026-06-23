@@ -1,3 +1,5 @@
+import type React from "react";
+
 export interface Dimensions {
   width: number;
   height: number;
@@ -102,6 +104,71 @@ export interface CustomerStatsData {
   change: string;
   isPositive: boolean;
   subtitle?: string;
+}
+
+// --- Admin state ---
+
+export interface AdminState {
+  data: User | null;
+  loading: boolean;
+  error: string | null;
+  saving: boolean;
+  saveError: string | null;
+}
+
+// --- Chart types ---
+
+export interface ChartStats {
+  totalProducts: number;
+  stockProducts: number;
+  outOfStock: number;
+  revenue: number;
+}
+
+export interface ChartDataPoint {
+  day: string;
+  value: number;
+}
+
+// --- Sidebar types ---
+
+export interface MenuItem {
+  label: string;
+  path: string;
+  icon: React.ComponentType<{ size?: number }>;
+}
+
+// --- Transaction types ---
+
+export type TransStatus = "Completed" | "Pending" | "Cancelled";
+
+export interface Transaction {
+  id: string;
+  customer: string;
+  date: string;
+  total: number;
+  method: string;
+  status: TransStatus;
+}
+
+// --- Customer types ---
+
+export type CustomerStatus = "Active" | "Inactive" | "VIP";
+
+// --- Category types ---
+
+export interface CategoryCardData {
+  icon: string;
+  label: string;
+  count: string;
+  slug: string;
+}
+
+// --- Social link types ---
+
+export interface SocialLink {
+  platform: string;
+  url: string;
 }
 
 // --- User types ---

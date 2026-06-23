@@ -1,5 +1,5 @@
 import { createSlice, createAsyncThunk, type PayloadAction } from "@reduxjs/toolkit";
-import type { User } from "@/interfaces/home";
+import type { User, AdminState } from "@/interfaces/home";
 
 const STORAGE_KEY = "admin_profile";
 
@@ -15,14 +15,6 @@ function loadAdminFromLocalStorage(): User | null {
     if (raw) return JSON.parse(raw) as User;
   } catch { }
   return null;
-}
-
-interface AdminState {
-  data: User | null;
-  loading: boolean;
-  error: string | null;
-  saving: boolean;
-  saveError: string | null;
 }
 
 const initialState: AdminState = {

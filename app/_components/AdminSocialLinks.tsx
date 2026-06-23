@@ -3,16 +3,13 @@
 import { useState } from "react";
 import { Box, Typography, Button, Dialog, DialogTitle, DialogContent, TextField, DialogActions, IconButton } from "@mui/material";
 
+import type { SocialLink } from "@/interfaces/home";
+
 const defaultAccounts = [
   { name: "Google", color: "#DB4437", icon: "G", url: "https://google.com" },
   { name: "Facebook", color: "#1877F2", icon: "f", url: "https://facebook.com" },
   { name: "Twitter", color: "#1DA1F2", icon: "X", url: "https://twitter.com" },
 ];
-
-interface SocialLink {
-  platform: string;
-  url: string;
-}
 
 export default function AdminSocialLinks() {
   const [links, setLinks] = useState<SocialLink[]>(

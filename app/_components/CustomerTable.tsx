@@ -14,9 +14,7 @@ import { ChevronLeft, ChevronRight } from "lucide-react";
 import { HorizontalDotsIcon } from "./icons";
 import { useSelector } from "react-redux";
 import type { RootState } from "../lib/store";
-import type { User } from "@/interfaces/home";
-
-type CustomerStatus = "Active" | "Inactive" | "VIP";
+import type { User, CustomerStatus } from "@/interfaces/home";
 
 const statuses: CustomerStatus[] = ["Active", "Inactive", "VIP"];
 
